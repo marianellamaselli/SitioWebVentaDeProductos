@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>My store</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="./assets/css/estilos.css">
+    </head>
+    <body>
+    <center>
+     <img src="./assets/img/tienda.jpg" alt="imagen de una tienda"/>
+     <div>Lista de Productos</div>
+        <table>
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Imagen</th>
+                <th>Descripcion</th>
+                <th>Precio</th>
+                <th>Categoria</th>
+            </tr>
+        </thead>
+        <tbody>
+            <?php foreach ($lp as $producto) { ?>
+            <tr>
+                <td><?php echo $producto["id"]; ?></td>
+                <td><?php echo $producto ["nombre_producto"]; ?></td>
+                <td><img src="./assets/img/<?php echo $producto["imagen"]; ?>" alt="<?php echo $producto["imagen"]; ?>"/></td>
+                <td><?php echo $producto["descripcion"] ?></td>
+                <td><?php echo $producto["precio"] ?></td>
+                <td><?php echo $producto["categoria_id"] ?></td>
+            </tr>
+            <?php } ?>
+        </tbody>
+        </table>
+     <button class="btn1"><a href="./backend/categorias.php?add" class="a">Agregar Categoria</a></button>
+     <button class="btn2"><a href="./backend/productos.php?add" class="a">Agregar Producto</a></button>
+    </center>
+    </body>
+</html>

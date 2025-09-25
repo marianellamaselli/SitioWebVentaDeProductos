@@ -1,0 +1,22 @@
+body {
+    text-align: center;
+    margin-top: 10%;
+}
+
+
+img {
+    width: 250px;
+    height: 300px
+}
+
+label{
+    font-family: cursive;
+    font-size: 15px;
+}
+
+.btn1{
+    background-color: red;
+    color: white;
+    border-radius: 15px;
+    margin-top: 1%;
+} 
